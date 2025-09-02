@@ -1,0 +1,11 @@
+#task {
+    border: none;
+    border-radius: 0;
+    border-bottom: thin solid gray;
+    font: 100 clamp(1rem, 1vw, 3rem) "Roboto", sans-serif;
+}
+
+#task:focus {
+    box-shadow: none;
+}
+

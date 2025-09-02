@@ -1,0 +1,4 @@
+footer > p {
+    font: 100 clamp(1rem, 1vw, 1.5rem) "Roboto";
+}
+

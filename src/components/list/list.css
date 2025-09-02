@@ -1,0 +1,72 @@
+#list-container {
+  height: 80% !important;
+}
+
+.list-group {
+  border-radius: 0 !important;
+  height: 13.5rem;
+}
+
+@media (min-height: 600px) {
+  .list-group {
+    height: 20rem;
+  }
+}
+@media (min-height: 800px) {
+  .list-group {
+    height: 30rem;
+  }
+}
+@media (min-height: 900px) {
+  .list-group {
+    height: 40rem;
+  }
+}
+@media (min-height: 1100px) {
+  .list-group {
+    height: 50rem;
+  }
+}
+@media (min-height: 1350px) {
+  .list-group {
+    height: 58rem;
+  }
+}
+
+.btn {
+  font: 100 clamp(0.5rem, 1vw + 0.5rem, 1.5rem) "Roboto", sans-serif;
+}
+
+
+.list-group-item  {
+  border-radius: 0 !important;
+  border: none;
+  border-bottom: thin solid lightgray;
+  border-top: thin solid lightgray;
+  font: 100 clamp(1rem, 1vw + 0.5rem, 1.5rem) "Roboto", sans-serif;
+}
+
+.list-group-item:first-child{
+  border-top: none;
+}
+
+.list-group-item:last-child{
+  border-bottom: none;
+}
+
+.list-group-item span:focus {
+  outline: none;
+}
+
+.list-group-item span::selection {
+  background-color: rgb(141, 141, 141);
+  color: white;
+}
+
+.btn-group {
+  visibility: hidden;
+}
+
+.list-group-item:hover .btn-group {
+  visibility: initial;
+}
